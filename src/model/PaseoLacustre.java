@@ -52,13 +52,10 @@ public class PaseoLacustre extends ServicioTuristico {
     }
 
     @Override
-    public void mostrarInformacion(int indentacion = 0) {
-        super.mostrarInformacion(indentacion);
+    public void mostrarInformacion() {
+        super.mostrarInformacion();
 
-        String tabs = "";
-        for (int i = 0; i < indentacion; i++) { tabs += "\t"; }
-
-        System.out.println(tabs + "Tipo de Embarcacion: " + getTipoEmbarcacion());
+        System.out.println("Tipo de Embarcacion: " + getTipoEmbarcacion());
     }
 
     /**

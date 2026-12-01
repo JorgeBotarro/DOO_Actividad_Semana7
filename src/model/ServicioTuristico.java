@@ -32,12 +32,9 @@ public class ServicioTuristico {
         this.duracionHoras = duracionHoras;
     }
 
-    public void mostrarInformacion(int indentacion = 0) {
-        String tabs = "";
-        for (int i = 0; i < indentacion; i++) { tabs += "\t"; }
-
-        System.out.println(tabs + "Nombre: " + getNombre());
-        System.out.println(tabs + "Duracion Horas: " + getDuracionHoras());
+    public void mostrarInformacion() {
+        System.out.println("Nombre: " + getNombre());
+        System.out.println("Duracion Horas: " + getDuracionHoras());
     }
 
     /**

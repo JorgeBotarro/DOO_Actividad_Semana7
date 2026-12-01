@@ -49,13 +49,10 @@ public class RutaGastronomica extends ServicioTuristico {
     }
 
     @Override
-    public void mostrarInformacion(int indentacion = 0) {
-        super.mostrarInformacion(indentacion);
+    public void mostrarInformacion() {
+        super.mostrarInformacion();
 
-        String tabs = "";
-        for (int i = 0; i < indentacion; i++) { tabs += "\t"; }
-
-        System.out.println(tabs + "Numero de Paradas: " + getNumeroParadas());
+        System.out.println("Numero de Paradas: " + getNumeroParadas());
     }
 
     /**

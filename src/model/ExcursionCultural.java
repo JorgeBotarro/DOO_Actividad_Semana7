@@ -52,13 +52,10 @@ public class ExcursionCultural extends ServicioTuristico {
     }
 
     @Override
-    public void mostrarInformacion(int indentacion = 0) {
-        super.mostrarInformacion(indentacion);
+    public void mostrarInformacion() {
+        super.mostrarInformacion();
 
-        String tabs = "";
-        for (int i = 0; i < indentacion; i++) { tabs += "\t"; }
-
-        System.out.println(tabs + "Lugar historico: " + getLugarHistorico());
+        System.out.println("Lugar historico: " + getLugarHistorico());
     }
 
     /**
