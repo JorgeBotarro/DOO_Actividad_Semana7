@@ -1,0 +1,87 @@
+package model;
+
+/**
+ * Paseo Lacustre
+ */
+public class PaseoLacustre extends ServicioTuristico {
+    private String tipoEmbarcacion;
+
+    /**
+     * Constructor Vacio
+     */
+    public PaseoLacustre() {
+        super();
+    }
+
+    /**
+     * Constructor Parcial
+     * @param tipoEmbarcacion
+     */
+    public PaseoLacustre(String tipoEmbarcacion) {
+        super();
+        this.tipoEmbarcacion = tipoEmbarcacion;
+    }
+
+    /**
+     * Constructor de Copia Vacio
+     * @param servicioTuristico
+     */
+    public PaseoLacustre(ServicioTuristico servicioTuristico) {
+        super(servicioTuristico);
+    }
+
+    /**
+     * Constructor de Copia Completo
+     * @param servicioTuristico
+     * @param tipoEmbarcacion
+     */
+    public PaseoLacustre(ServicioTuristico servicioTuristico, String tipoEmbarcacion) {
+        super(servicioTuristico);
+        this.tipoEmbarcacion = tipoEmbarcacion;
+    }
+
+    /**
+     * Constructor Completo
+     * @param nombre
+     * @param duracionHoras
+     * @param tipoEmbarcacion
+     */
+    public PaseoLacustre(String nombre, Double duracionHoras, String tipoEmbarcacion) {
+        super(nombre, duracionHoras);
+        this.tipoEmbarcacion = tipoEmbarcacion;
+    }
+
+    @Override
+    public void mostrarInformacion(int indentacion = 0) {
+        super.mostrarInformacion(indentacion);
+
+        String tabs = "";
+        for (int i = 0; i < indentacion; i++) { tabs += "\t"; }
+
+        System.out.println(tabs + "Tipo de Embarcacion: " + getTipoEmbarcacion());
+    }
+
+    /**
+     * Getter de Tipo de Embarcacion
+     * @return
+     */
+    public String getTipoEmbarcacion() {
+        return tipoEmbarcacion;
+    }
+
+    /**
+     * Setter de Tipo de Embarcacion
+     * @param tipoEmbarcacion
+     */
+    public void setTipoEmbarcacion(String tipoEmbarcacion) {
+        this.tipoEmbarcacion = tipoEmbarcacion;
+    }
+
+    @Override
+    public String toString() {
+        return "PaseoLacustre{" +
+                super.toString() +
+                ", tipoEmbarcacion='" + tipoEmbarcacion + '\'' +
+                '}';
+    }
+}
