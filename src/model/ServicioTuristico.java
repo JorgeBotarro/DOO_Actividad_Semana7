@@ -32,6 +32,9 @@ public class ServicioTuristico {
         this.duracionHoras = duracionHoras;
     }
 
+    /**
+     * Muestra la informacion del Servicio Turistico, un dato por linea.
+     */
     public void mostrarInformacion() {
         System.out.println("Nombre: " + getNombre());
         System.out.println("Duracion Horas: " + getDuracionHoras());
